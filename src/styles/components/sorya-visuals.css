@@ -1,0 +1,120 @@
+/* src/styles/sorya-visuals.css */
+
+.sorya-avatar {
+  width: 140px;
+  height: auto;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  animation: pulse-glow 2.5s infinite ease-in-out;
+}
+
+.sorya-ledger-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.05;
+  background-image: url('/liora_archive-of-whispers_v1.png');
+  background-size: cover;
+  background-position: center;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.sorya-glyph-divider {
+  width: 30px;
+  height: auto;
+  opacity: 0.3;
+  margin: 0.5rem auto;
+  display: block;
+}
+
+.sorya-ambient-chamber {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  max-height: 85%;
+  opacity: 0.08;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(142, 201, 255, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 24px rgba(142, 201, 255, 0.9);
+  }
+}
+
+.presence-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  z-index: 0;
+}
+
+.presence-base,
+.presence-reveal {
+  max-width: 280px;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  z-index: 1;
+  position: relative;
+}
+
+.fade-in {
+  animation: fadeIn ease-in 1s forwards;
+}
+
+.fade-out {
+  animation: fadeOut ease-out 1s forwards;
+}
+
+/* These ensure control overlays are above the image */
+.sorya-visual-container {
+  position: relative;
+  z-index: 2;
+}
+
+.breathe-listen-controls,
+.response-mode-container {
+  position: relative;
+  z-index: 3;
+}
+
+.presence-reveal {
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.2));
+  opacity: 0.95;
+}
+.presence-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 9rem;   /* increased from 2rem */
+  margin-bottom: 2rem; /* slight increase for flow */
+}
+
+.presence-reveal {
+  max-width: 320px;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+  z-index: 1;
+  position: relative;
+  opacity: 0.95;
+  animation: fadeIn ease-in 1s forwards;
+}
+
+@keyframes fadeIn {
+  0%   { opacity: 0; transform: scale(0.96); }
+  100% { opacity: 1; transform: scale(1); }
+}

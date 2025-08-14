@@ -1,0 +1,93 @@
+
+/* === Light Background for Resonant Memory Nodes === */
+.resonant-node {
+  background-color: #f0f6ff !important;
+  color: #1a1a1a !important;
+  border-color: #ccddee !important;
+}
+
+.ledger-container {
+  padding: 2rem;
+  background-color: #fdfcfb;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(100, 100, 100, 0.1);
+}
+
+.ledger-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.entry-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.2s;
+}
+
+.entry-card:hover {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.entry-tone-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+.entry-tone-dot.gentle { background-color: #a3d5a3; }
+.entry-tone-dot.intense { background-color: #f5a3a3; }
+.entry-tone-dot.neutral { background-color: #cccccc; }
+
+.entry-content {
+  margin-top: 0.5rem;
+  line-height: 1.5;
+  color: #333;
+}
+
+.ledger-filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.speak-button, .stop-button {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.speak-button {
+  background-color: #e0f0ff;
+  color: #005577;
+}
+
+.speak-button:hover {
+  background-color: #c2e4ff;
+}
+
+.stop-button {
+  background-color: #ffe5e5;
+  color: #770000;
+}
+
+.stop-button:hover {
+  background-color: #ffcccc;
+}
